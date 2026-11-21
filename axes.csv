@@ -1,0 +1,84 @@
+figure,page,panel,axis,tick_pt,tick_label
+Figure 4,10,left panel (A/H1N1),x: Observed HI-derived antigenicity,179.011,-5
+Figure 4,10,left panel (A/H1N1),x: Observed HI-derived antigenicity,199.397,-4
+Figure 4,10,left panel (A/H1N1),x: Observed HI-derived antigenicity,219.783,-3
+Figure 4,10,left panel (A/H1N1),x: Observed HI-derived antigenicity,240.170,-2
+Figure 4,10,left panel (A/H1N1),x: Observed HI-derived antigenicity,260.556,-1
+Figure 4,10,left panel (A/H1N1),x: Observed HI-derived antigenicity,280.942,0
+Figure 4,10,left panel (A/H1N1),y: Predicted antigenicity,308.767,0
+Figure 4,10,left panel (A/H1N1),y: Predicted antigenicity,318.961,-0.5
+Figure 4,10,left panel (A/H1N1),y: Predicted antigenicity,329.154,-1
+Figure 4,10,left panel (A/H1N1),y: Predicted antigenicity,339.346,-1.5
+Figure 4,10,left panel (A/H1N1),y: Predicted antigenicity,349.540,-2
+Figure 4,10,left panel (A/H1N1),y: Predicted antigenicity,359.733,-2.5
+Figure 4,10,left panel (A/H1N1),y: Predicted antigenicity,369.926,-3
+Figure 4,10,left panel (A/H1N1),y: Predicted antigenicity,380.119,-3.5
+Figure 4,10,left panel (A/H1N1),y: Predicted antigenicity,390.312,-4
+Figure 4,10,left panel (A/H1N1),y: Predicted antigenicity,400.505,-4.5
+Figure 4,10,middle panel (A/H3N2),x: Observed HI-derived antigenicity,304.096,-5
+Figure 4,10,middle panel (A/H3N2),x: Observed HI-derived antigenicity,324.481,-4
+Figure 4,10,middle panel (A/H3N2),x: Observed HI-derived antigenicity,344.868,-3
+Figure 4,10,middle panel (A/H3N2),x: Observed HI-derived antigenicity,365.254,-2
+Figure 4,10,middle panel (A/H3N2),x: Observed HI-derived antigenicity,385.640,-1
+Figure 4,10,middle panel (A/H3N2),x: Observed HI-derived antigenicity,406.026,0
+Figure 4,10,middle panel (A/H3N2),y: Predicted antigenicity,308.767,0
+Figure 4,10,middle panel (A/H3N2),y: Predicted antigenicity,318.961,-0.5
+Figure 4,10,middle panel (A/H3N2),y: Predicted antigenicity,329.154,-1
+Figure 4,10,middle panel (A/H3N2),y: Predicted antigenicity,339.346,-1.5
+Figure 4,10,middle panel (A/H3N2),y: Predicted antigenicity,349.540,-2
+Figure 4,10,middle panel (A/H3N2),y: Predicted antigenicity,359.733,-2.5
+Figure 4,10,middle panel (A/H3N2),y: Predicted antigenicity,369.926,-3
+Figure 4,10,middle panel (A/H3N2),y: Predicted antigenicity,380.119,-3.5
+Figure 4,10,middle panel (A/H3N2),y: Predicted antigenicity,390.312,-4
+Figure 4,10,middle panel (A/H3N2),y: Predicted antigenicity,400.505,-4.5
+Figure 7,13,left panel (historical recommended strain),x: Pseudo-time,179.888,0
+Figure 7,13,left panel (historical recommended strain),x: Pseudo-time,203.717,0.005
+Figure 7,13,left panel (historical recommended strain),x: Pseudo-time,227.545,0.01
+Figure 7,13,left panel (historical recommended strain),x: Pseudo-time,251.376,0.015
+Figure 7,13,left panel (historical recommended strain),x: Pseudo-time,275.204,0.02
+Figure 7,13,left panel (historical recommended strain),y: Taxa,80.191,1600
+Figure 7,13,left panel (historical recommended strain),y: Taxa,94.913,1400
+Figure 7,13,left panel (historical recommended strain),y: Taxa,109.633,1200
+Figure 7,13,left panel (historical recommended strain),y: Taxa,124.355,1000
+Figure 7,13,left panel (historical recommended strain),y: Taxa,139.074,800
+Figure 7,13,left panel (historical recommended strain),y: Taxa,153.796,600
+Figure 7,13,left panel (historical recommended strain),y: Taxa,168.517,400
+Figure 7,13,left panel (historical recommended strain),y: Taxa,183.239,200
+Figure 7,13,left panel (historical recommended strain),y: Taxa,197.959,0
+Figure 7,13,middle panel (FluEvoFormer-ranked strain),x: Pseudo-time,314.155,0
+Figure 7,13,middle panel (FluEvoFormer-ranked strain),x: Pseudo-time,338.038,0.005
+Figure 7,13,middle panel (FluEvoFormer-ranked strain),x: Pseudo-time,361.920,0.01
+Figure 7,13,middle panel (FluEvoFormer-ranked strain),x: Pseudo-time,385.802,0.015
+Figure 7,13,middle panel (FluEvoFormer-ranked strain),x: Pseudo-time,409.685,0.02
+Figure 7,13,middle panel (FluEvoFormer-ranked strain),y: Taxa,80.191,1600
+Figure 7,13,middle panel (FluEvoFormer-ranked strain),y: Taxa,94.913,1400
+Figure 7,13,middle panel (FluEvoFormer-ranked strain),y: Taxa,109.633,1200
+Figure 7,13,middle panel (FluEvoFormer-ranked strain),y: Taxa,124.355,1000
+Figure 7,13,middle panel (FluEvoFormer-ranked strain),y: Taxa,139.074,800
+Figure 7,13,middle panel (FluEvoFormer-ranked strain),y: Taxa,153.796,600
+Figure 7,13,middle panel (FluEvoFormer-ranked strain),y: Taxa,168.517,400
+Figure 7,13,middle panel (FluEvoFormer-ranked strain),y: Taxa,183.239,200
+Figure 7,13,middle panel (FluEvoFormer-ranked strain),y: Taxa,197.959,0
+Figure 7,13,right panel (clade-level context),x: Date,456.345,2015
+Figure 7,13,right panel (clade-level context),x: Date,471.743,2016
+Figure 7,13,right panel (clade-level context),x: Date,487.138,2017
+Figure 7,13,right panel (clade-level context),x: Date,502.539,2018
+Figure 7,13,right panel (clade-level context),x: Date,517.935,2019
+Figure 7,13,right panel (clade-level context),x: Date,533.333,2020
+Figure 7,13,right panel (clade-level context),x: Date,548.728,2021
+Figure 7,13,right panel (clade-level context),y: fraction of panel height (frame lines),197.959,0
+Figure 7,13,right panel (clade-level context),y: fraction of panel height (frame lines),76.511,1
+Figure 11,17,embedding space,x: Embedding dimension 1,205.801,-2
+Figure 11,17,embedding space,x: Embedding dimension 1,229.615,-1
+Figure 11,17,embedding space,x: Embedding dimension 1,253.429,0
+Figure 11,17,embedding space,x: Embedding dimension 1,277.240,1
+Figure 11,17,embedding space,x: Embedding dimension 1,301.054,2
+Figure 11,17,embedding space,x: Embedding dimension 1,324.865,3
+Figure 11,17,embedding space,y: Embedding dimension 2,360.227,5
+Figure 11,17,embedding space,y: Embedding dimension 2,384.041,4
+Figure 11,17,embedding space,y: Embedding dimension 2,407.852,3
+Figure 11,17,embedding space,y: Embedding dimension 2,431.666,2
+Figure 11,17,embedding space,y: Embedding dimension 2,455.479,1
+Figure 11,17,embedding space,y: Embedding dimension 2,479.291,0
+Figure 11,17,embedding space,y: Embedding dimension 2,503.105,-1
+Figure 11,17,embedding space,y: Embedding dimension 2,526.918,-2
